@@ -50,7 +50,7 @@
         "recoil": "^0.1.2"
     },
     "devDependencies": {
-        "@babel/core": "7.12.9",
+        "@babel/core": "7.29.6",
         "@babel/preset-env": "^7.12.7",
         "@babel/preset-react": "^7.12.7",
         "@babel/preset-typescript": "^7.12.7",
